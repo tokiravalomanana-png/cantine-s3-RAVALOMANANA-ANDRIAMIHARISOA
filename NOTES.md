@@ -5,7 +5,7 @@
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 |---|---|---|---|
 | Étudiant A |RAVALOMANANA | ETU |004935 |
-| Étudiant B || ETU | |
+| Étudiant B |ANDRIAMIHARISOA Riana Ezekiel| ETU |004738 |
 
 Adresse du dépôt public : 
 
