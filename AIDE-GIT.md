@@ -44,7 +44,7 @@ git add .
 git commit -m "Projet de départ"
 git branch -M main
 git remote add origin https://github.com/<compte>/cantine-s3-....git
-git push -u origin main
+ 
 ```
 
 Au moment du `push`, GitHub ne demande plus le mot de passe du compte. Deux possibilités :
